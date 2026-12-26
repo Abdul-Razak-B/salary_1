@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "account": {
+    "name": "Abdul Razak",
+    "handle": "@abdulrazakb63",
+    "salary": 62430,
+    "currency": "PKR"
+  },
+  "expenses": [
+    {
+      "id": "exp-tax",
+      "title": "Tax",
+      "amount": 468,
+      "category": "Miscellaneous",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-charity",
+      "title": "Charity",
+      "amount": 2000,
+      "category": "Family",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-family-younger-brother",
+      "title": "Younger Brother (Family Support)",
+      "amount": 1000,
+      "category": "Family",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-family-younger-sister",
+      "title": "Younger Sister (Family Support)",
+      "amount": 1000,
+      "category": "Family",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-family-elder-sister",
+      "title": "Elder Sister (Family Support)",
+      "amount": 1000,
+      "category": "Family",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-hostel-mess",
+      "title": "Hostel Mess",
+      "amount": 7000,
+      "category": "Housing",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-hostel-rent",
+      "title": "Hostel Rent",
+      "amount": 3000,
+      "category": "Housing",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-travel-drk-suk",
+      "title": "Travel DRK - SUK",
+      "amount": 4400,
+      "category": "Transport",
+      "dueDate": "",
+      "note": "Daharki to Sukkur",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-travel-drk-ryk",
+      "title": "Travel DRK - RYK",
+      "amount": 4400,
+      "category": "Transport",
+      "dueDate": "",
+      "note": "Daharki to Rahim Yar Khan",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-mobile-package",
+      "title": "Mobile Package",
+      "amount": 2800,
+      "category": "Utilities",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-personal-savings",
+      "title": "Personal Savings",
+      "amount": 25000,
+      "category": "Savings",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-commutative-savings",
+      "title": "Commutative Savings",
+      "amount": 2000,
+      "category": "Savings",
+      "dueDate": "",
+      "note": "",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    },
+    {
+      "id": "exp-misc-remaining-balance",
+      "title": "Miscellaneous (Remaining Balance)",
+      "amount": 8362,
+      "category": "Miscellaneous",
+      "dueDate": "",
+      "note": "Matches salary minus listed items (62430 - 54068)",
+      "paid": false,
+      "starter": false,
+      "createdAt": "2026-12-26T09:41:00.000Z",
+      "updatedAt": "2026-12-26T09:41:00.000Z"
+    }
+  ],
+  "lastResetAt": null,
+  "resetHistory": [],
+  "hoot": {
+    "dismissed": true,
+    "voiceEnabled": false,
+    "tipIndex": 0
+  }
+}
